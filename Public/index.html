@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoOnes — Login Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div class="brand">no<span>o</span>nes<sup>✦</sup></div>
+
+    <section class="card">
+      <h1>Welcome to NoOnes</h1>
+
+      <div class="socials">
+        <button class="social" type="button" aria-label="Google">
+          <img src="https://www.google.com/favicon.ico" alt="Google">
+        </button>
+        <button class="social" type="button" aria-label="Apple">
+          <img src="https://www.apple.com/favicon.ico" alt="Apple">
+        </button>
+        <button class="social" type="button" aria-label="Telegram">
+          <img src="https://telegram.org/img/t_logo.png" alt="Telegram">
+        </button>
+      </div>
+
+      <form id="loginForm">
+        <label for="identifier">Email/Phone number</label>
+        <input id="identifier" name="identifier" type="text"
+               placeholder="Email/Phone number" autocomplete="username" required>
+
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password"
+                 placeholder="Password" autocomplete="current-password" required>
+          <button id="togglePassword" class="eye" type="button">⌁</button>
+        </div>
+
+        <button class="forgot" type="button">Forgot password?</button>
+        <button class="login" id="loginButton" type="submit">Log in</button>
+      </form>
+
+      <p id="message" class="message" aria-live="polite"></p>
+      <p class="signup">No account yet? <button type="button">Sign up</button></p>
+    </section>
+
+    <div class="controls">
+      <button class="sun" type="button">☼</button>
+      <button id="themeToggle" class="switch" type="button">
+        <span></span>
+      </button>
+      <span class="moon">☾</span>
+      <button class="language" type="button">English <span>⌄</span></button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
